@@ -46,7 +46,7 @@ Este projeto apresenta um painel interativo desenvolvido no Power BI Desktop, co
 ## ✍️ Autora
 
 **Jaqueline Gomes**  
-💼 LinkedIn: www.linkedin.com/in/jaqueline-sgs
+💼 LinkedIn: www.linkedin.com/in/jaqueline-gs
 
 
 
